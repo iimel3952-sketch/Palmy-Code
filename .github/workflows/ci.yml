@@ -1,0 +1,39 @@
+name: Palmy Code CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  check-website-code:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Check website-code screens
+        run: |
+          test ! -d modules
+          for screen in home-screen login-screen sign-up-screen passkey-face-screen download-screen; do
+            test -f "website-code/$screen/index.html"
+            test -f "website-code/$screen/style.css"
+            test -f "website-code/$screen/script.js"
+            node --check "website-code/$screen/script.js"
+          done
+          test -f website-code/index.html
+          test -f website-code/style.css
+          test -f website-code/script.js
+          node --check website-code/script.js
+
+      - name: Upload website code
+        uses: actions/upload-artifact@v4
+        with:
+          name: palmy-code-website-code
+          path: website-code
