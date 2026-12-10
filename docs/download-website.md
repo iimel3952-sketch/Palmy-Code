@@ -14,14 +14,9 @@ https://github.com/iimel3952-sketch/Palmy-Code/releases/tag/v1.1.0
 
 The app is unsigned, so Windows or Edge may show a warning. Only choose More info -> Run anyway if you trust the download.
 
-## Module website code
+## Website code
 
-Palmy Code has 100 module folders. Each module includes useful app code and website code:
-
-- index.js
-- index.html
-- style.css
-- script.js
+website-code/ holds all website code with five screen folders: home-screen, login-screen, sign-up-screen, passkey-face-screen, download-screen.
 
 ## Project
 
