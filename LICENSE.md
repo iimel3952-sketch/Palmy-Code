@@ -1,3 +1,3 @@
 # License
 
-Copyright © 2026 Ji / Palmy Flask. All rights reserved.
+Copyright © 2026 Palmy Flask LLC. All rights reserved.

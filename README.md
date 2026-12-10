@@ -2,7 +2,7 @@
 
 # Palmy Code
 
-### VS Code-style Windows code editor, made for Ji
+### VS Code-style Windows code editor, made for Ji · Palmy Flask LLC
 
 [![Release](https://img.shields.io/github/v/release/iimel3952-sketch/Palmy-Code?style=for-the-badge&color=007acc)](https://github.com/iimel3952-sketch/Palmy-Code/releases)
 [![Downloads](https://img.shields.io/github/downloads/iimel3952-sketch/Palmy-Code/total?style=for-the-badge&color=1ed760)](https://github.com/iimel3952-sketch/Palmy-Code/releases)
@@ -92,5 +92,7 @@ Contact: truckhour@outlook.com
 <div align="center">
 
 **Palmy Code — code in style.**
+
+© 2026 Palmy Flask LLC
 
 </div>
