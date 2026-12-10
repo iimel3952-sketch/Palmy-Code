@@ -16,6 +16,8 @@
 
 </div>
 
+![Palmy Code screenshot](docs/screenshot.png)
+
 ---
 
 ## Download
