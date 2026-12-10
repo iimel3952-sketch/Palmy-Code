@@ -18,6 +18,8 @@
 
 ![Palmy Code screenshot](docs/screenshot.png)
 
+![Palmy Code app GIF](docs/palmycode.gif)
+
 ---
 
 ## Download
