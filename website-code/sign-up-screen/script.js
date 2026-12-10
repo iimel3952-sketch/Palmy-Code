@@ -1,0 +1,1 @@
+const f=document.getElementById('form'),s=document.getElementById('status');f.onsubmit=e=>{e.preventDefault();if(password.value!==confirm.value){s.textContent='Passwords do not match.';return}s.textContent='Sign-up screen ready. Connect the account backend to create accounts for real.'};
