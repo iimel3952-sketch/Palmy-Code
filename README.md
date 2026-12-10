@@ -1,14 +1,30 @@
+<div align="center">
+
 # Palmy Code
 
-Palmy Code is a Windows desktop code editor with a VS Code-style dark design, made for Ji.
+### VS Code-style Windows code editor, made for Ji
+
+[![Release](https://img.shields.io/github/v/release/iimel3952-sketch/Palmy-Code?style=for-the-badge&color=007acc)](https://github.com/iimel3952-sketch/Palmy-Code/releases)
+[![Downloads](https://img.shields.io/github/downloads/iimel3952-sketch/Palmy-Code/total?style=for-the-badge&color=1ed760)](https://github.com/iimel3952-sketch/Palmy-Code/releases)
+[![Windows](https://img.shields.io/badge/Windows-Desktop_App-0078d4?style=for-the-badge&logo=windows)](https://github.com/iimel3952-sketch/Palmy-Code/releases/tag/v1.1.0)
+[![C++](https://img.shields.io/badge/C%2B%2B-main.cpp-00599c?style=for-the-badge&logo=cplusplus)](main.cpp)
+[![VS Code Style](https://img.shields.io/badge/VS_Code-Style_Design-007acc?style=for-the-badge&logo=visualstudiocode)](https://github.com/iimel3952-sketch/Palmy-Code)
+[![Extensions](https://img.shields.io/badge/PalmyCode-Extensions-8b5cf6?style=for-the-badge)](EXTENSIONS.md)
+[![License](https://img.shields.io/badge/License-All_Rights_Reserved-black?style=for-the-badge)](LICENSE.md)
+
+**[Download PalmyCode-Windows.zip](https://github.com/iimel3952-sketch/Palmy-Code/releases/tag/v1.1.0)**
+
+</div>
+
+---
 
 ## Download
 
-Download **PalmyCode-Windows.zip** from the latest release:
+1. Download **PalmyCode-Windows.zip** from [Releases](https://github.com/iimel3952-sketch/Palmy-Code/releases/tag/v1.1.0).
+2. Unzip it.
+3. Open **PalmyCode.exe**.
 
-https://github.com/iimel3952-sketch/Palmy-Code/releases/tag/v1.1.0
-
-Unzip it, then open `PalmyCode.exe` on Windows. The app is unsigned, so Windows, Edge, or Google Drive may warn first. Choose **Download anyway**, **Keep**, or **More info → Run anyway** if you trust the file.
+The app is unsigned, so Windows, Edge, or Google Drive may warn first. Choose **Download anyway**, **Keep**, or **More info → Run anyway** if you trust the file.
 
 ## Features
 
@@ -28,19 +44,30 @@ Unzip it, then open `PalmyCode.exe` on Windows. The app is unsigned, so Windows,
 
 Built-in extensions, with ON/OFF buttons:
 
-- Palmy Dark Theme
-- Palmy Snippets
-- GitHub
-- Muse AI Helper
-- Truck Hour Tools
+| Extension | What it does |
+|---|---|
+| Palmy Dark Theme | Dark VS Code-style look |
+| Palmy Snippets | Code snippet help |
+| GitHub | GitHub-ready workflow |
+| Muse AI Helper | AI helper extension slot |
+| Truck Hour Tools | Truck Hour tools |
 
-## Source file
+More: [EXTENSIONS.md](EXTENSIONS.md)
 
-The file that made `PalmyCode.exe` is:
+## Files
 
-- `main.cpp`
+| File | Purpose |
+|---|---|
+| `main.cpp` | Source file that made PalmyCode.exe |
+| `README.md` | This page |
+| `CHANGELOG.md` | Version history |
+| `EXTENSIONS.md` | Extension list |
+| `CONTRIBUTING.md` | How to help |
+| `LICENSE.md` | License |
+| `build.bat` | Windows build helper |
+| `.gitignore` | Ignored build files |
 
-## Build on Windows
+## Build
 
 With MinGW-w64:
 
@@ -48,10 +75,18 @@ With MinGW-w64:
 x86_64-w64-mingw32-g++ -O2 -mwindows -static -o PalmyCode.exe main.cpp -lcomdlg32
 ```
 
+Or run `build.bat` on Windows with MinGW-w64 installed.
+
 ## Truck Hour
 
-Truck Hour website and desktop app:
-
-https://github.com/iimel3952-sketch/Truck-Hour
+Truck Hour website and desktop app: https://github.com/iimel3952-sketch/Truck-Hour
 
 Contact: truckhour@outlook.com
+
+---
+
+<div align="center">
+
+**Palmy Code — code in style.**
+
+</div>
