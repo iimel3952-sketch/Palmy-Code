@@ -1,0 +1,1 @@
+const f=document.getElementById('form'),s=document.getElementById('status');document.getElementById('show').onclick=()=>{const p=document.getElementById('password');p.type=p.type==='password'?'text':'password'};f.onsubmit=e=>{e.preventDefault();s.textContent='Login screen ready. Connect the account backend to sign in for real.'};
